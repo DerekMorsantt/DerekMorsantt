@@ -1,22 +1,25 @@
-### Hello World. I'm Derek Morales 👋.
----
-<p>
-  <img src="./dd9nvgt-10b1bc61-c854-446a-bac5-c746e007fd99-1687275450.gif" align="right" width="15%"/>
-  <samp>
-    <br>Soy un estudiante de programación de 4to Diversificado.<br>
-    <br>🔹 Actualmente estoy aprendiendo Java y JavaScript.
-    <br>🔹 Desarrollo web estático con HTML y CSS.
-    <br>🔹 Conocimientos básicos en bases de datos relacionales y consultas SQL.
-    <br>🔹 Me interesa el desarrollo de páginas web, aplicaciones móviles y videojuegos.
-    <br>🔹 Mi portafolio personal en línea: https://derekmorsantt.github.io/PortafolioPersonal/
-    </samp>
-   <br>
-  <br>
-  <p align="center">
-    <samp>
-      #HTML, #CSS, #Java, #Git, #SQL, #Bash, #Linux, #JavaScript
-     </samp>
-    <br>
-  </p>
-  
-</p>
+<div align="center">
+
+<img src="./assets/header.svg" alt="Derek Morsant · Ing. en Sistemas" width="100%">
+
+<img src="./assets/fetch.svg" alt="derekfetch: Derek Morsant, estudiante de Ingeniería en Sistemas. Aprendiendo Astro, TypeScript y Tailwind. Lenguajes: JavaScript, Java, SQL, HTML y CSS. Terminal: Git, Bash y Linux." width="100%">
+
+</div>
+
+### `アクティビティ` · mis contribuciones
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DerekMorsantt/DerekMorsantt/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DerekMorsantt/DerekMorsantt/output/snake-light.svg">
+  <img alt="Viborita comiéndose mi gráfico de contribuciones" src="https://raw.githubusercontent.com/DerekMorsantt/DerekMorsantt/output/snake-dark.svg" width="100%">
+</picture>
+
+### `リンク` · enlaces
+
+- Portafolio: [derekmorsantt.github.io/PortafolioPersonal](https://derekmorsantt.github.io/PortafolioPersonal/)
+
+<!-- Para poner tu propio GIF, sube el archivo a la carpeta assets y quita los signos de comentario de la línea de abajo:
+<p align="center"><img src="./assets/mi-gif.gif" alt="" width="220"></p>
+-->
+
+<p align="right"><b>つづく</b></p>
