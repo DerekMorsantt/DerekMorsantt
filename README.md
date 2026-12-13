@@ -2,7 +2,7 @@
 
 <img src="./assets/header.svg" alt="Derek Morsant · Ing. en Sistemas" width="100%">
 
-<img src="./assets/fetch.svg" alt="derekfetch: Derek Morsant, estudiante de Ingeniería en Sistemas. Aprendiendo Astro, TypeScript y Tailwind. Lenguajes: JavaScript, Java, SQL, HTML y CSS. Terminal: Git, Bash y Linux." width="100%">
+<img src="./assets/fetch-v2.svg" alt="derekfetch: Derek Morsant, estudiante de Ingeniería en Sistemas. Aprendiendo Astro, TypeScript y Tailwind. Lenguajes: JavaScript, Java, SQL, HTML y CSS. Terminal: Git, Bash y Linux." width="100%">
 
 </div>
 
