@@ -17,7 +17,8 @@
 ### `リンク` · enlaces
 
 - Portafolio: [derekmorsantt.github.io/PortafolioPersonal](https://derekmorsantt.github.io/PortafolioPersonal/)
-- Página Web: [triangulo.com gt] (https://triangulo.com.gt)
+- Página Web:
+https://triangulo.com.gt
 
 <!-- Para poner tu propio GIF, sube el archivo a la carpeta assets y quita los signos de comentario de la línea de abajo:
 <p align="center"><img src="./assets/mi-gif.gif" alt="" width="220"></p>
