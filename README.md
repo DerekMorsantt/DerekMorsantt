@@ -18,8 +18,7 @@
 
 - Portafolio: [derekmorsantt.github.io/PortafolioPersonal](https://derekmorsantt.github.io/PortafolioPersonal/)
 - Páginas Web:
-https://triangulo.com.gt
-https://squishgt.com
+https://triangulo.com.gt - https://squishgt.com
 <!-- Para poner tu propio GIF, sube el archivo a la carpeta assets y quita los signos de comentario de la línea de abajo:
 <p align="center"><img src="./assets/mi-gif.gif" alt="" width="220"></p>
 -->
